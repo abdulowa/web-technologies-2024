@@ -1,4 +1,3 @@
-
 function pickPropArray(arr, prop) {
     let result = [];
 

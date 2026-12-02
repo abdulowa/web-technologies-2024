@@ -1,5 +1,4 @@
-
-function longestPrefix(strs) {
+git add .function longestPrefix(strs) {
     if (strs.length === 0) {
         return '';
     }

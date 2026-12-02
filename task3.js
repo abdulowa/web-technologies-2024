@@ -1,4 +1,3 @@
-
 function spinWords(str) {
     let words = str.split(' ');
 
