@@ -48,13 +48,13 @@ function createMenu(items) {
 
         if (item.children) {
             html += '<button type="button" class="section" aria-expanded="false">' +
-                '<span class="arrow">▸</span><span class="folder">📁</span>' +
+                '<img class="arrow" src="img/chevron-down.png" alt=""><img class="folder" src="img/folder.png" alt="">' +
                 item.title + '</button>';
 
             // Рекурсивный вызов для вложенных пунктов.
             html += createMenu(item.children);
         } else {
-            html += '<span class="leaf"><span class="folder">📁</span>' +
+            html += '<span class="leaf"><img class="folder" src="img/folder.png" alt="">' +
                 item.title + '</span>';
         }
 

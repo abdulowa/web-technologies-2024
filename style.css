@@ -32,7 +32,7 @@ body {
     display: flex;
     align-items: center;
     gap: 7px;
-    min-height: 34px;
+    min-height: 36px;
     box-sizing: border-box;
     font: inherit;
     color: inherit;
@@ -53,18 +53,20 @@ body {
 
 .arrow {
     display: inline-block;
-    width: 14px;
-    color: #666;
+    width: 16px;
+    height: 16px;
+    transform: rotate(-90deg);
 }
 
 .open > .section .arrow {
-    transform: rotate(90deg);
+    transform: rotate(0deg);
 }
 
 .folder {
-    font-size: 21px;
+    width: 32px;
+    height: 32px;
 }
 
 .leaf {
-    padding-left: 25px;
+    padding-left: 27px;
 }
